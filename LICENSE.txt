@@ -1,0 +1,34 @@
+                               WTFNOAIPL
+        DO WHAT THE FUCK YOU WANT TO EXCEPT "AI" PUBLIC LICENSE
+                       Version 1, December 2026
+
+Copyright (C) 2026 Edhem Avdagic
+
+Everyone is permitted to copy and distribute verbatim or modified
+copies of this license document, and changing it is allowed as long
+as the name is changed, UNLESS the person or entity interacting with
+this software is in any way affiliated, profits from, interacts with,
+uses or is generally interested in large language models or
+any other generative machine learning model in any form
+presently existing or created in the future.
+
+            DO WHAT THE FUCK YOU WANT TO EXCEPT "AI" PUBLIC LICENSE
+        TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+   0. You just DO WHAT THE FUCK YOU WANT TO
+
+   1. Fuck "AI"
+
+                           DISCLAIMER
+This software is provided "AS IS", without warranty of any kind,
+express or implied, including but not limited to the warranties of
+merchantability, fitness for a particular purpose and noninfringement.
+In no event shall the authors be liable for any claim, damages or
+other liability, whether in an action of contract, tort or otherwise,
+arising from, out of or in connection with the software or the use or
+other dealings in the software.
+
+So in short:
+                      DO WHATEVER YOU WANT,
+                   BUT IF IT BREAKS SOMETHING,
+               DON’T COME CRYING — OR SUING — TO ME.
